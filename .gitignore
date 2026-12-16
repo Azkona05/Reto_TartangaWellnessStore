@@ -1,0 +1,68 @@
+# ===== Compilación (Gradle, Maven, IDEs) =====
+.gradle/
+build/
+target/
+out/
+bin/
+*.class
+*.log
+hs_err_pid*
+
+# Los wrappers SÍ se suben: permiten compilar sin instalar Gradle o Maven
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Android =====
+# Ruta del SDK de cada ordenador
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+*.ap_
+*.aab
+*.dex
+output-metadata.json
+
+# APK generados al compilar: fuera.
+# Los juegos de recursos/apks SÍ se suben (son parte de la entrega).
+*.apk
+!/recursos/apks/*.apk
+
+# ===== IDEs =====
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.kotlin/
+# Eclipse / Spring Tools
+.classpath
+.project
+.settings/
+.metadata/
+.factorypath
+.apt_generated/
+# VS Code
+.vscode/
+
+# ===== Claves y configuración privada =====
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+application-local.properties
+application-local.yml
+
+# ===== Sistema operativo y temporales =====
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+*.swp
+
+# ===== Entrega =====
+# El .zip final se genera, no se versiona
+*.zip
